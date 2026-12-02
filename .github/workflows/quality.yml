@@ -1,0 +1,51 @@
+name: Portfolio quality checks
+
+on:
+  push:
+    branches: [portfolio-redesign]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Parse application modules
+        run: |
+          node --input-type=module --check < app.js
+          node --input-type=module --check < content.js
+      - name: Check required routes and metadata
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync } from 'node:fs';
+          const app = readFileSync('app.js', 'utf8');
+          const html = readFileSync('index.html', 'utf8');
+          const config = JSON.parse(readFileSync('vercel.json', 'utf8'));
+          const required = [
+            '/work/her-digital-playbook', '/work/campusify', '/concept-lab',
+            '/concepts/aura-skin', '/concepts/olive-table', '/concepts/maison-elara',
+            '/concepts/atelier-noir', '/concepts/velvet-beauty',
+            '/concepts/estate-and-co', '/concepts/flowspace',
+            '/about', '/expertise', '/approach', '/interview', '/evaluation', '/contact'
+          ];
+          for (const route of required) {
+            if (!app.includes(route) && !app.includes(route.split('/').at(-1))) {
+              throw new Error('Missing route reference: ' + route);
+            }
+          }
+          if (!html.includes('<title>Princess Immanuel')) throw new Error('Missing page title');
+          if (html.includes('\\n')) throw new Error('Found escaped newline in HTML source');
+          if (!Array.isArray(config.rewrites) || config.rewrites.length === 0) {
+            throw new Error('Missing Vercel route rewrite');
+          }
+          console.log('Static route and metadata checks passed.');
+          NODE

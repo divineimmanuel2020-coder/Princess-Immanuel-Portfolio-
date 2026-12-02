@@ -70,4 +70,5 @@ Prepare for Vercel. Do not configure DNS, production integrations, or deploy wit
 - Search, sorting, local demo cart, candidate scorecard and enquiry validation are initial frontend interactions; verify edge cases and accessibility in QA.
 - Real project details: supplied descriptions only; technical stacks and exact implemented features require verification.
 - Backend, Resend, Supabase, Cloudinary and production authentication/payments: not connected.
-- QA and deployment: pending.
+- A GitHub Actions static-check workflow has been added for JavaScript module parsing, route references, metadata and Vercel rewrite presence; a successful run has not yet been observed.
+- Browser-level QA, responsive visual review and deployment: pending.

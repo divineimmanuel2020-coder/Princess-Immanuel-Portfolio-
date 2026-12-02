@@ -1,0 +1,1 @@
+Reserved asset locations: profile portraits, introduction/interview videos, real project screenshots, concept campaign imagery and branding. Replace central image references in content.js with approved licensed or generated assets. Do not commit secrets.

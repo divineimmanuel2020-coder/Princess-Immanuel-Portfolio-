@@ -62,7 +62,7 @@ Prepare for Vercel. Do not configure DNS, production integrations, or deploy wit
 - Stage 1 foundation: initial pass committed on `portfolio-redesign`; `main` remains unchanged.
 - Static application shell, responsive styling, route resolver and Vercel rewrite added.
 - Main portfolio pages and seven concept routes have initial frontend implementations.
-- The seven concepts currently share a common demonstration structure with distinct copy, image references and accent identities; each still needs deeper individual art direction and industry-specific interactions before it meets the full brief.
+- Seven concept routes have now been differentiated with distinct art direction and industry-specific experiences: restaurant menu/request form, property search and listing details, SaaS dashboard, and retail bag/search/filter/favourites with fashion sizing and cosmetics shade controls.\n- These remain frontend demonstrations with illustrative data, not production commerce, booking, real estate inventory or SaaS services.
 - Search, sorting, local demo cart, candidate scorecard and enquiry validation are initial frontend interactions; verify edge cases and accessibility in QA.
 - Real project details: supplied descriptions only; technical stacks and exact implemented features require verification.
 - Backend, Resend, Supabase, Cloudinary and production authentication/payments: not connected.

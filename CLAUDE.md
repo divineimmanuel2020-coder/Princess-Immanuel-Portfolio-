@@ -68,7 +68,7 @@ Prepare for Vercel. Do not configure DNS, production integrations, or deploy wit
 - Seven concept routes have now been differentiated with distinct art direction and industry-specific experiences: restaurant menu/request form, property search and listing details, SaaS dashboard, and retail bag/search/filter/favourites with fashion sizing and cosmetics shade controls.
 - These remain frontend demonstrations with illustrative data, not production commerce, booking, real estate inventory or SaaS services.
 - Search, sorting, local demo cart, candidate scorecard and enquiry validation are initial frontend interactions; verify edge cases and accessibility in QA.
-- Retail concept stores now include a responsive product-detail overlay with contextual product copy, an add-to-demo-bag action, and modal dismissal; product details remain available after filtering/search.
+- Retail concept stores now include six-item catalogues for skincare, fragrance, fashion and cosmetics, plus a responsive product-detail overlay with contextual product copy, an add-to-demo-bag action, and modal dismissal; product details remain available after filtering/search.
 - Demo shopping bags now expose per-item increment/decrement and remove controls, with totals recalculated locally. No real payment or order submission occurs.
 - Real project details: supplied descriptions only; technical stacks and exact implemented features require verification.
 - Backend, Resend, Supabase, Cloudinary and production authentication/payments: not connected.

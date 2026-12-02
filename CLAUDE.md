@@ -59,9 +59,11 @@ Keep future assets in descriptive folders: assets/profile, assets/videos, assets
 Prepare for Vercel. Do not configure DNS, production integrations, or deploy without explicit approval. Proposed portfolio domain is portfolio.herdigitalplaybook.com and is not yet confirmed/configured.
 
 ## Current status
-- Stage 1 foundation: in progress.
-- Main portfolio and route shell: initial implementation.
-- Seven concept routes: initial distinct frontend demonstrations.
+- Stage 1 foundation: initial pass committed on `portfolio-redesign`; `main` remains unchanged.
+- Static application shell, responsive styling, route resolver and Vercel rewrite added.
+- Main portfolio pages and seven concept routes have initial frontend implementations.
+- The seven concepts currently share a common demonstration structure with distinct copy, image references and accent identities; each still needs deeper individual art direction and industry-specific interactions before it meets the full brief.
+- Search, sorting, local demo cart, candidate scorecard and enquiry validation are initial frontend interactions; verify edge cases and accessibility in QA.
 - Real project details: supplied descriptions only; technical stacks and exact implemented features require verification.
 - Backend, Resend, Supabase, Cloudinary and production authentication/payments: not connected.
 - QA and deployment: pending.

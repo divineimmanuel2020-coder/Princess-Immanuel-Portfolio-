@@ -28,6 +28,8 @@ jobs:
           node --input-type=module <<'NODE'
           import { readFileSync } from 'node:fs';
           const app = readFileSync('app.js', 'utf8');
+          const content = readFileSync('content.js', 'utf8');
+          const source = app + content;
           const html = readFileSync('index.html', 'utf8');
           const config = JSON.parse(readFileSync('vercel.json', 'utf8'));
           const required = [
@@ -38,7 +40,7 @@ jobs:
             '/about', '/expertise', '/approach', '/interview', '/evaluation', '/contact'
           ];
           for (const route of required) {
-            if (!app.includes(route) && !app.includes(route.split('/').at(-1))) {
+            if (!source.includes(route) && !source.includes(route.split('/').at(-1))) {
               throw new Error('Missing route reference: ' + route);
             }
           }

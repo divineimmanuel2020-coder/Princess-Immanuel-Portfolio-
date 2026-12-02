@@ -22,9 +22,10 @@ Build a premium, editorial, interactive interview-style portfolio for a Website 
 
 ## Design direction
 - Replace the previous black-and-gold product designer identity entirely.
-- New foundation: warm paper, ink, muted olive, clay and restrained cobalt accents.
-- Editorial serif display typography paired with a highly readable sans-serif.
-- Strong whitespace, confident typography, real photography, refined borders and purposeful motion.
+- Current direction: graphic editorial, electric cobalt blue (#3157F5), signal lime (#D9F05B), warm white (#F4F3EE) and near-black (#14171B).
+- Space Grotesk display typography paired with DM Sans for readable interface copy.
+- Confident oversized type, asymmetrical image collages, high-contrast dark sections, sharp graphic details and purposeful motion.
+- This direction intentionally replaces the earlier soft earth-tone/serif concept; do not drift back to muted olive, clay or luxury-neutral styling for the main portfolio.
 - No generic freelancer template, excessive gradients, unnecessary glass effects or decorative animation.
 - Mobile-first, keyboard accessible, high contrast and reduced-motion aware.
 
@@ -62,6 +63,8 @@ Prepare for Vercel. Do not configure DNS, production integrations, or deploy wit
 - Stage 1 foundation: initial pass committed on `portfolio-redesign`; `main` remains unchanged.
 - Static application shell, responsive styling, route resolver and Vercel rewrite added.
 - Main portfolio pages and seven concept routes have initial frontend implementations.
+- Homepage has been art-directed into a new graphic-editorial experience with a typographic hero, three-image collage, introduction-film placeholder, real-project feature layout, seven-concept grid, approach section and strong contact close.
+- Main portfolio visual system now uses cobalt, signal lime, warm white, near-black and Space Grotesk; the seven concept experiences retain their own distinct industry palettes.
 - Seven concept routes have now been differentiated with distinct art direction and industry-specific experiences: restaurant menu/request form, property search and listing details, SaaS dashboard, and retail bag/search/filter/favourites with fashion sizing and cosmetics shade controls.
 - These remain frontend demonstrations with illustrative data, not production commerce, booking, real estate inventory or SaaS services.
 - Search, sorting, local demo cart, candidate scorecard and enquiry validation are initial frontend interactions; verify edge cases and accessibility in QA.

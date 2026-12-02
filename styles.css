@@ -23,3 +23,19 @@ footer{background:#0d0f12;color:#f4f3ee;padding:45px 0 18px}footer .wrap{align-i
 
 /* Individual concept typography remains independent of the portfolio identity. */
 .concept-aura-skin{--serif:'DM Sans',Arial,sans-serif}.concept-olive-table{--serif:'Cormorant Garamond',Georgia,serif}.concept-maison-elara{--serif:'Cormorant Garamond',Georgia,serif}.concept-atelier-noir{--serif:'Space Grotesk',Arial,sans-serif}.concept-velvet-beauty{--serif:'DM Sans',Arial,sans-serif}.concept-estate-and-co{--serif:'DM Sans',Arial,sans-serif}.concept-flowspace{--serif:'Space Grotesk',Arial,sans-serif}
+
+
+/* Product detail experience */
+.detail-link{display:inline-flex;margin-top:8px;padding:8px 0;border:0;border-bottom:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:.78rem;letter-spacing:.04em;cursor:pointer}
+.product-detail-modal[hidden]{display:none}
+.product-detail-modal{position:fixed;z-index:1000;inset:0;display:grid;place-items:center;padding:24px;background:rgba(12,14,18,.78);backdrop-filter:blur(8px)}
+.detail-layout{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.9fr);gap:clamp(22px,4vw,56px);width:min(900px,100%);max-height:min(86vh,760px);overflow:auto;padding:clamp(20px,4vw,48px);background:#f4f3ee;color:#14171b}
+.detail-layout>img{width:100%;height:100%;min-height:360px;max-height:560px;object-fit:cover}
+.detail-layout>div{align-self:center}
+.detail-layout h2{margin:14px 0;font-size:clamp(2rem,5vw,4rem);line-height:.98}
+.detail-layout p{line-height:1.7}
+.detail-price{font-weight:700;font-size:1.2rem}
+.detail-layout ul{padding-left:18px;line-height:1.9;margin:20px 0}
+.detail-close{position:fixed;z-index:1001;top:22px;right:24px;width:44px;height:44px;border:1px solid rgba(255,255,255,.6);border-radius:50%;background:#f4f3ee;color:#14171b;font-size:28px;cursor:pointer}
+body.modal-open{overflow:hidden}
+@media(max-width:640px){.product-detail-modal{padding:12px}.detail-layout{grid-template-columns:1fr;gap:18px;max-height:90vh;padding:18px}.detail-layout>img{min-height:230px;max-height:280px}.detail-close{top:18px;right:18px}}
